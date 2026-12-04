@@ -1,5 +1,5 @@
-/* Dawnward servis işçisi — sürüm 0fd0dc68e8c7 (pwa-kur.js üretir; elle düzenleme) */
-const ONBELLEK = "rb-0fd0dc68e8c7";
+/* Dawnward servis işçisi — sürüm 2f026b8c5107 (pwa-kur.js üretir; elle düzenleme) */
+const ONBELLEK = "rb-2f026b8c5107";
 const AG_ONCE = ["./", "index.html", "kasa.json", "oyun.bin"];
 const DOSYALAR = AG_ONCE.concat(["manifest.webmanifest", "ikon-180.png", "ikon-192.png", "ikon-512.png", "ikon-maskable-512.png"]);
 self.addEventListener("install", e => { e.waitUntil(caches.open(ONBELLEK).then(c => c.addAll(DOSYALAR)).then(() => self.skipWaiting())); });
